@@ -70,4 +70,5 @@ Là thủ môn duy nhất cho đến nay được trao danh hiệu "Quả bóng 
 Được nhiều người coi là cầu thủ vĩ đại nhất Italy, Meazza tham dự hai kỳ World Cup mà Italy đều giành chức vô địch. Sinh ra và lớn lên ở ngoại ô Milan, Meazza 24 tuổi khi Italy đăng cai World Cup năm 1934. Đá ở cánh phải thay vì ở vị trí tiền đạo cắm ưa thích, ông khuấy đảo các hàng phòng ngự bằng những cú rê bóng và dàn dựng tình huống dẫn đến bàn thắng quyết định của Angelo Schiavio trong trận chung kết gặp Tiệp Khắc. Bốn năm sau, Meazza chỉ ghi một bàn trên chấm phạt đền trong trận bán kết gặp Brazil. Đó cũng là lần cuối cùng ông xuất hiện trong màu áo tuyển Italy. AC Milan và Inter Milan đã đặt tên cho sân vận động chung là Stadio Giuseppe Meazza (được biết đến nhiều hơn với tên gọi San Siro) sau khi ông qua đời năm 1979.
 
 -Nguồn: <a href="http://mangcacuoc.net/ty-le-bong-da"><b>keo bong da</b></a>-
+
 Xem nhiều thông tin hay hơn về bóng đá tại <a href="http://mangcacuoc.net/ty-le-bong-da"><b>ty le ca cuoc</b></a>
