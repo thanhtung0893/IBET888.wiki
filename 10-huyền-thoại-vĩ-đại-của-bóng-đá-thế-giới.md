@@ -1,6 +1,8 @@
+Theo trang <a href="http://tintucbong88.blogspot.com/"><b>bong88</b></a> được biết mới đây <a href="http://mangcacuoc.net/ty-le-bong-da"><b>ty le bong da</b></a> đã cập nhật danh sách 10 cầu thủ vĩ đại nhất của bóng đá thế giới
+
 <h3><b>1. Pele</b></h3>
 
-<img src="https://images-blogger-opensocial.googleusercontent.com/gadgets/proxy?url=http%3A%2F%2Fmedia.baotintuc.vn%2F2014%2F06%2F05%2F19%2F53%2Fb1.jpg&container=blogger&gadget=a&rewriteMime=image%2F*" align:center>
+<img src="https://images-blogger-opensocial.googleusercontent.com/gadgets/proxy?url=http%3A%2F%2Fmedia.baotintuc.vn%2F2014%2F06%2F05%2F19%2F53%2Fb1.jpg&container=blogger&gadget=a&rewriteMime=image%2F*">
 
 Được coi là cầu thủ vĩ đại nhất lịch sử bóng đá, Pele đã giành 3 chức vô địch World Cup Brazil. Khi giúp các “Selecao” nâng cao chiếc cúp vàng năm 1958, Pele mới chỉ là một chàng thanh niên. 4 năm sau, ông lặp lại điều đó dù chỉ chơi một trận do gặp chấn thương. Sự nghiệp của Pele đạt đỉnh cao khi đưa "vũ điệu samba" đăng quang số một thế giới tại World Cup 1970. Đến này, Pele vẫn là cầu thủ duy nhất lập "hat-trick" ba lần vô địch World Cup. 
 
@@ -66,3 +68,6 @@ Là thủ môn duy nhất cho đến nay được trao danh hiệu "Quả bóng 
 <img src="https://images-blogger-opensocial.googleusercontent.com/gadgets/proxy?url=http%3A%2F%2Fmedia.baotintuc.vn%2F2014%2F06%2F05%2F20%2F19%2Fb10.jpg&container=blogger&gadget=a&rewriteMime=image%2F*">
 
 Được nhiều người coi là cầu thủ vĩ đại nhất Italy, Meazza tham dự hai kỳ World Cup mà Italy đều giành chức vô địch. Sinh ra và lớn lên ở ngoại ô Milan, Meazza 24 tuổi khi Italy đăng cai World Cup năm 1934. Đá ở cánh phải thay vì ở vị trí tiền đạo cắm ưa thích, ông khuấy đảo các hàng phòng ngự bằng những cú rê bóng và dàn dựng tình huống dẫn đến bàn thắng quyết định của Angelo Schiavio trong trận chung kết gặp Tiệp Khắc. Bốn năm sau, Meazza chỉ ghi một bàn trên chấm phạt đền trong trận bán kết gặp Brazil. Đó cũng là lần cuối cùng ông xuất hiện trong màu áo tuyển Italy. AC Milan và Inter Milan đã đặt tên cho sân vận động chung là Stadio Giuseppe Meazza (được biết đến nhiều hơn với tên gọi San Siro) sau khi ông qua đời năm 1979.
+
+-Nguồn: <a href="http://mangcacuoc.net/ty-le-bong-da"><b>keo bong da</b></a>-
+Xem nhiều thông tin hay hơn về bóng đá tại <a href="http://mangcacuoc.net/ty-le-bong-da"><b>ty le ca cuoc</b></a>
