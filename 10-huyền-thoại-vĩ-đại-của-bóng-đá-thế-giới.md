@@ -1,6 +1,6 @@
 <h3><b>1. Pele</b></h3>
 
-<align="center"><img src="https://images-blogger-opensocial.googleusercontent.com/gadgets/proxy?url=http%3A%2F%2Fmedia.baotintuc.vn%2F2014%2F06%2F05%2F19%2F53%2Fb1.jpg&container=blogger&gadget=a&rewriteMime=image%2F*"></a>
+<align:center><img src="https://images-blogger-opensocial.googleusercontent.com/gadgets/proxy?url=http%3A%2F%2Fmedia.baotintuc.vn%2F2014%2F06%2F05%2F19%2F53%2Fb1.jpg&container=blogger&gadget=a&rewriteMime=image%2F*"></a>
 
 Được coi là cầu thủ vĩ đại nhất lịch sử bóng đá, Pele đã giành 3 chức vô địch World Cup Brazil. Khi giúp các “Selecao” nâng cao chiếc cúp vàng năm 1958, Pele mới chỉ là một chàng thanh niên. 4 năm sau, ông lặp lại điều đó dù chỉ chơi một trận do gặp chấn thương. Sự nghiệp của Pele đạt đỉnh cao khi đưa "vũ điệu samba" đăng quang số một thế giới tại World Cup 1970. Đến này, Pele vẫn là cầu thủ duy nhất lập "hat-trick" ba lần vô địch World Cup. 
 
