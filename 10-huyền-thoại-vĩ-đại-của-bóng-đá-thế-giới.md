@@ -1,4 +1,4 @@
-Theo trang <a href="http://tintucbong88.blogspot.com/"><b>bong88</b></a> được biết mới đây <a href="http://mangcacuoc.net/ty-le-bong-da"><b>ty le bong da</b></a> đã cập nhật danh sách 10 cầu thủ vĩ đại nhất của bóng đá thế giới
+Theo trang <a href="http://7mbongro.blogspot.com/"><b>7m bong da</b></a> được biết mới đây <a href="http://u99bet.net/ca-do-bong-da-online-ca-cuoc-the-thao-truc-tuyen/"><b>ty le bong da</b></a> đã cập nhật danh sách 10 cầu thủ vĩ đại nhất của bóng đá thế giới
 
 <h3><b>1. Pele</b></h3>
 
@@ -69,6 +69,6 @@ Là thủ môn duy nhất cho đến nay được trao danh hiệu "Quả bóng 
 
 Được nhiều người coi là cầu thủ vĩ đại nhất Italy, Meazza tham dự hai kỳ World Cup mà Italy đều giành chức vô địch. Sinh ra và lớn lên ở ngoại ô Milan, Meazza 24 tuổi khi Italy đăng cai World Cup năm 1934. Đá ở cánh phải thay vì ở vị trí tiền đạo cắm ưa thích, ông khuấy đảo các hàng phòng ngự bằng những cú rê bóng và dàn dựng tình huống dẫn đến bàn thắng quyết định của Angelo Schiavio trong trận chung kết gặp Tiệp Khắc. Bốn năm sau, Meazza chỉ ghi một bàn trên chấm phạt đền trong trận bán kết gặp Brazil. Đó cũng là lần cuối cùng ông xuất hiện trong màu áo tuyển Italy. AC Milan và Inter Milan đã đặt tên cho sân vận động chung là Stadio Giuseppe Meazza (được biết đến nhiều hơn với tên gọi San Siro) sau khi ông qua đời năm 1979.
 
--Nguồn: <a href="http://mangcacuoc.net/ty-le-bong-da"><b>keo bong da</b></a>-
+-nguồn: <a href="http://u99bet.net/xoc-dia-online-choi-game-xoc-dia-truc-tuyen-hay-nhat/"><b>xoc dia</b></a>-
 
-Xem nhiều thông tin hay hơn về bóng đá tại <a href="http://mangcacuoc.net/ty-le-bong-da"><b>ty le ca cuoc</b></a>
+Đọc thêm nhiều thông tin về bóng đá hơn tại <a href="http://u99bet.net/song-bai-online-choi-game-song-bai-truc-tuyen-hay-nhat/"><b>song bai online</b></a>
