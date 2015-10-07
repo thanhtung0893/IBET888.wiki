@@ -1,3 +1,5 @@
+Theo bài viết từ trang <a href="http://7mbongro.blogspot.com/"><b>7m bong da</b></a> - <a href="http://u99bet.net/ca-do-bong-da-online-ca-cuoc-the-thao-truc-tuyen/"><b>ty le bong da</b></a>
+
 Trong thể thao, bất kể đó là môn thể thao nào thì tuổi thọ của một vận động viên cũng đều rất thấp. Điển hình nhất là trong môn thể thao vua, tài năng của bạn có thể phát hiện và phát triển từ khi bạn còn nhỏ nhưng khi bạn đã đạt tới độ tuổi mà phản xạ, tốc độ cũng như thể lực của bạn không còn thì dù trước đây bạn có giỏi cách mấy cũng không thể ngăn cản được những cản trở tuổi tác đến với bạn.
 
 Ronaldo cũng thế, khi mà anh đã bắt đầu bước qua sườn núi bên kia của sự nghiệp, mọi người ai cũng đang nghĩ tới việc sắp phải chia tay thêm một tượng đài bóng đá nữa. Điều này hoàn toàn đúng, vì kể từ khi Ronaldo nhận được quả bóng vàng 2014, phong độ của anh rất mất ổn định và những gì anh thể hiện khiến nhiều người phải lo lắng.
@@ -21,3 +23,7 @@ Có lẽ vấn đề tuổi tác đã khiến anh không thể phát huy đượ
 Đã đến lúc phải chia tay?
 
 Viễn cảnh chia tay Real đang dần hiện ra mỗi lúc một rõ ràng. Và đó sẽ là sự thực nếu như phần còn lại của mùa giải Ronaldo và các đồng đội không tạo nên được những bước ngoặc lớn để mang về cho mình những danh hiệu cao quý.
+
+-nguồn: <a href="http://u99bet.net/xoc-dia-online-choi-game-xoc-dia-truc-tuyen-hay-nhat/"><b>xoc dia</b></a>-
+
+Đọc thêm nhiều bài viết hơn tại: <a href="http://u99bet.net/song-bai-online-choi-game-song-bai-truc-tuyen-hay-nhat/"><b>song bai online</b></a>
