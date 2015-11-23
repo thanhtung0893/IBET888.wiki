@@ -15,4 +15,4 @@ Công Phượng chưa có tên trong danh sách QBV Việt Nam, chân sút HAGL 
 
 Trong danh sách QBV nam năm 2015 và cầu thủ trẻ xuất sắc, duy nhất có Đỗ Duy Mạnh (Hà Nội) có tên ở cả hai hạng mục. Trước đó, ở giải thưởng danh giá này chỉ có Văn Quyến, Công Vinh là những người có tên trong hai vị trí này.
 
-Nguồn: [gai xinh](gaixinh1.com)
+Nguồn: [gai xinh](http://www.gaixinh1.com/)
